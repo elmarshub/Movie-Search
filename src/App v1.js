@@ -1,8 +1,4 @@
 import { useState } from "react";
-import { createRequire } from 'module';
-
-const require = createRequire(import.meta.url);
-
 const average = (arr) =>
   arr.reduce((acc, cur, i, arr) => acc + cur / arr.length, 0);
 
